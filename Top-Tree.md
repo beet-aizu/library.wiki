@@ -47,3 +47,14 @@ static Cluster compress(Cluster &x,Vertex*v,Cluster &y){
 
 ## 実装
 https://beet-aizu.github.io/library/toptree/toptree.cpp
+
+## その他
+* light-edge は LCT 上の辺と一対一対応するが heavy-edge はしない
+* heavy-edge は適当に切っていい
+* light-edge はある splay 木の根から生えている
+* HL分解とは違って葉以外でも heavy-edge 0 本も可
+* splay木を in-order で DFS すると heavy-edge からなるパスに現れる頂点を列挙できる
+* splay 木の根は元の木の根とは全く関係ない
+* LCT で light-edge を何本も通るケースの計算量やばいのでは→ポテンシャル関数を二倍すると light-edge 繋ぎ換え後の splay にコストを押しつけられる
+* rake 用の頂点は N で抑えられるのでポテンシャルの定義に含めてしまえば TopTree も同じ計算量になる
+
