@@ -22,7 +22,7 @@ void toggle(){
 ```
 
 ## rake
-compress に渡す引数を 2 つに減らすため、「v から生えている rake 用のデータ」を x に持たせる。 
+compress に渡す Cluster を 2 つに減らすため、「v から生えている rake 用のデータ」を x に持たせる。 
 ```cpp
 static Cluster rake(Cluster &x,Cluster &y){
   Cluster z;
