@@ -15,7 +15,10 @@
 ## toggle
 やるだけ。
 ```cpp
-void toggle(){swap(data,reversed);}
+void toggle(){
+  assert(rake==identity()); // toggle するときは Compress Node のはず
+  swap(data,reversed);
+}
 ```
 
 ## rake
