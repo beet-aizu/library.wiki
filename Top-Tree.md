@@ -33,6 +33,12 @@ static Cluster rake(Cluster &x,Cluster &y){
 }
 ```
 
+```mermaid
+flowchart BT
+A[_] -->|x| v
+B[_] -->|y| v
+```
+
 ## compress
 toggle 用に reversed も計算しておく。
 ```cpp
@@ -43,6 +49,12 @@ static Cluster compress(Cluster &x,Vertex*v,Cluster &y){
   z.rake=identity();
   return z;
 }
+```
+
+```mermaid
+flowchart LR
+A[_] -->|x| v
+v -->|y| B[_]
 ```
 
 ## 実装
@@ -57,4 +69,3 @@ https://beet-aizu.github.io/library/toptree/toptree.cpp
 * splay 木の根は元の木の根とは全く関係ない
 * LCT で light-edge を何本も通るケースの計算量やばいのでは→ポテンシャル関数を二倍すると light-edge 繋ぎ換え後の splay にコストを押しつけられる
 * rake 用の頂点は N で抑えられるのでポテンシャルの定義に含めてしまえば TopTree も同じ計算量になる
-
